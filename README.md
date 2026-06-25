@@ -17,8 +17,8 @@ Plan's coverage matrix, and an SDD's functional requirements map onto the RACD's
 In Claude Code, add this marketplace, then install the plugins you want.
 
 ```
-# add the marketplace (replace with your repo once pushed to GitHub)
-/plugin marketplace add your-org/ea-webflow-docs-marketplace
+# add the marketplace
+/plugin marketplace add felixeallan/ea-webflow-docs-marketplace
 
 # install all three
 /plugin install webflow-sdd-generator@ea-webflow-docs
