@@ -8,6 +8,7 @@ implementations, all output as Edgar Allan brand-styled `.docx`:
 | `webflow-sdd-generator` | Solution Design Document (`.docx` + `.md`) | Design — how the solution works |
 | `webflow-requirements-acceptance` | Requirements & Acceptance Criteria (`.docx`) | Approval anchor — defines "done", ID'd testable criteria |
 | `webflow-qa-test-plan` | QA Test Plan (`.docx`) | Verification — test cases derived from the RACD's acceptance criteria |
+| `webflow-maintenance-readme` | Handoff / Maintenance README (`.md`) | Handoff — how to maintain & troubleshoot the build |
 
 The three chain together: the RACD's acceptance-criteria IDs (`AC-01`, …) flow into the QA Test
 Plan's coverage matrix, and an SDD's functional requirements map onto the RACD's requirements.
@@ -17,13 +18,14 @@ Plan's coverage matrix, and an SDD's functional requirements map onto the RACD's
 In Claude Code, add this marketplace, then install the plugins you want.
 
 ```
-# add the marketplace
-/plugin marketplace add felixeallan/ea-webflow-docs-marketplace
+# add the marketplace (replace with your repo once pushed to GitHub)
+/plugin marketplace add your-org/ea-webflow-docs-marketplace
 
-# install all three
+# install all four
 /plugin install webflow-sdd-generator@ea-webflow-docs
 /plugin install webflow-requirements-acceptance@ea-webflow-docs
 /plugin install webflow-qa-test-plan@ea-webflow-docs
+/plugin install webflow-maintenance-readme@ea-webflow-docs
 ```
 
 After installing, run `/reload-plugins` (or restart Claude Code) so the skills become available in
@@ -68,9 +70,12 @@ ea-webflow-docs-marketplace/
     ├── webflow-requirements-acceptance/
     │   ├── .claude-plugin/plugin.json
     │   └── skills/webflow-requirements-acceptance/
-    └── webflow-qa-test-plan/
+    ├── webflow-qa-test-plan/
+    │   ├── .claude-plugin/plugin.json
+    │   └── skills/webflow-qa-test-plan/
+    └── webflow-maintenance-readme/
         ├── .claude-plugin/plugin.json
-        └── skills/webflow-qa-test-plan/
+        └── skills/webflow-maintenance-readme/   (SKILL.md, references/)
 ```
 
 ## Validate before pushing

@@ -4,8 +4,8 @@
     "name": "Edgar Allan"
   },
   "metadata": {
-    "description": "Edgar Allan documentation toolkit for custom Webflow implementations: Solution Design Document, Requirements & Acceptance Criteria, and QA Test Plan generators. All output brand-styled .docx.",
-    "version": "1.0.0",
+    "description": "Edgar Allan documentation toolkit for custom Webflow implementations: Solution Design Document, Requirements & Acceptance Criteria, QA Test Plan, and Handoff/Maintenance README generators.",
+    "version": "1.1.0",
     "pluginRoot": "./plugins"
   },
   "plugins": [
@@ -29,6 +29,14 @@
       "name": "webflow-qa-test-plan",
       "source": "./plugins/webflow-qa-test-plan",
       "description": "Generate a QA Test Plan that derives test cases from the RACD acceptance criteria (one per AC-ID) with an auto-built coverage matrix. Brand-styled .docx.",
+      "version": "1.0.0",
+      "author": { "name": "Edgar Allan" },
+      "category": "documentation"
+    },
+    {
+      "name": "webflow-maintenance-readme",
+      "source": "./plugins/webflow-maintenance-readme",
+      "description": "Generate a Handoff / Maintenance README (single .md) so future developers can maintain and troubleshoot a Webflow build without reverse-engineering it.",
       "version": "1.0.0",
       "author": { "name": "Edgar Allan" },
       "category": "documentation"

@@ -1,0 +1,6 @@
+{
+  "name": "webflow-maintenance-readme",
+  "version": "1.0.0",
+  "description": "Generate a Handoff / Maintenance README (single .md) for a Webflow implementation, so future developers can maintain and troubleshoot it without reverse-engineering the build.",
+  "author": { "name": "Edgar Allan" }
+}
