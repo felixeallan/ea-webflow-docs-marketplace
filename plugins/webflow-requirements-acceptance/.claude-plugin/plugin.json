@@ -1,0 +1,6 @@
+{
+  "name": "webflow-requirements-acceptance",
+  "version": "1.0.0",
+  "description": "Generate a client-ready Requirements & Acceptance Criteria Document (RACD) for a Webflow implementation as a brand-styled .docx, with ID'd, testable acceptance criteria.",
+  "author": { "name": "Edgar Allan" }
+}

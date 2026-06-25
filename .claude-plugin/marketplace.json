@@ -1,0 +1,37 @@
+{
+  "name": "ea-webflow-docs",
+  "owner": {
+    "name": "Edgar Allan"
+  },
+  "metadata": {
+    "description": "Edgar Allan documentation toolkit for custom Webflow implementations: Solution Design Document, Requirements & Acceptance Criteria, and QA Test Plan generators. All output brand-styled .docx.",
+    "version": "1.0.0",
+    "pluginRoot": "./plugins"
+  },
+  "plugins": [
+    {
+      "name": "webflow-sdd-generator",
+      "source": "./plugins/webflow-sdd-generator",
+      "description": "Generate a client-ready Solution Design Document (SDD) for a Webflow implementation as a brand-styled .docx and .md.",
+      "version": "1.0.0",
+      "author": { "name": "Edgar Allan" },
+      "category": "documentation"
+    },
+    {
+      "name": "webflow-requirements-acceptance",
+      "source": "./plugins/webflow-requirements-acceptance",
+      "description": "Generate a client-ready Requirements & Acceptance Criteria Document (RACD) — the approval anchor — with discrete, ID'd, testable acceptance criteria. Brand-styled .docx.",
+      "version": "1.0.0",
+      "author": { "name": "Edgar Allan" },
+      "category": "documentation"
+    },
+    {
+      "name": "webflow-qa-test-plan",
+      "source": "./plugins/webflow-qa-test-plan",
+      "description": "Generate a QA Test Plan that derives test cases from the RACD acceptance criteria (one per AC-ID) with an auto-built coverage matrix. Brand-styled .docx.",
+      "version": "1.0.0",
+      "author": { "name": "Edgar Allan" },
+      "category": "documentation"
+    }
+  ]
+}

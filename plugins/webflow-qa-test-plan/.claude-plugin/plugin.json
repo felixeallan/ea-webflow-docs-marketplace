@@ -1,0 +1,6 @@
+{
+  "name": "webflow-qa-test-plan",
+  "version": "1.0.0",
+  "description": "Generate a QA Test Plan for a Webflow implementation as a brand-styled .docx, deriving test cases from RACD acceptance criteria with a coverage matrix.",
+  "author": { "name": "Edgar Allan" }
+}

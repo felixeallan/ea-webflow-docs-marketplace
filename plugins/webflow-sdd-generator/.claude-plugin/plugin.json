@@ -1,0 +1,6 @@
+{
+  "name": "webflow-sdd-generator",
+  "version": "1.0.0",
+  "description": "Generate a client-ready Solution Design Document (SDD) for a Webflow implementation as a brand-styled .docx and .md.",
+  "author": { "name": "Edgar Allan" }
+}
